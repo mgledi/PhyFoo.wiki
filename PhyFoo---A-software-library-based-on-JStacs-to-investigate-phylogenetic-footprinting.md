@@ -6,4 +6,4 @@
 * "Combining phylogenetic footprinting with motif models incorporating intra-motif dependencies".
 Advanced users should be able to use *PhyFoo* for de-novo motif prediction. Unfortunately, it is not very user-friendly yet.
 
-The purpose of this wiki is to describe the usage of the single tools embedded in **PhyFoo**.
+The purpose of this wiki is to describe the usage of the single tools embedded in **PhyFoo** and to give readers of the above-mentioned articles the chance to repeat all tests and to recreate the results. 
