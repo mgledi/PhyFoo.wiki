@@ -3,6 +3,7 @@ This page describes the tools and their configuration used to perform de-novo mo
 
 # Train a phylogenetic footprinting model
 Please see the TrainModel page for a more comprehensive overview about the available parameters for model training. The following configuration can be used to train a model without evolution. 
+    
     # the phylogenetic tree to use in newick format. In this configuration branch lengths will be ignored
     TREE="(SPECIES_0:1.0,SPECIES_1:1.0,SPECIES_2:1.0,SPECIES_3:1.0,SPECIES_4:1.0)";
     # the seed for the random number generator used to split the datasets into training and test
@@ -10,7 +11,6 @@ Please see the TrainModel page for a more comprehensive overview about the avail
     # define the classpath with PhyFoo.jar and dependencies
     CLASSPATH="PATH_TO_PhyFoo.jar;PATH_TO_LIBS"
     java -cp $CLASSPATH training.Train
-
     # define parameters for the algorithm
     --algorithm.emrestarts=20
     --algorithm.emsteps=100
@@ -24,7 +24,7 @@ Please see the TrainModel page for a more comprehensive overview about the avail
     --model.newick=$TREE
     --model.fg.length=THE_LENGTH_OF_THE_EXEPECTED_MOTIF
     --model.strandmodel=true
-    --model.evolution=true
+    --model.evolution=false
     --output.results=YOUR_OUTPUT_DIRECTORY/results.dat
     --output.model.shm=YOUR_OUTPUT_DIRECTORY/learnedSHM.dat
     --output.model.background=YOUR_OUTPUT_DIRECTORY/learnedBG.dat
