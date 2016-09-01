@@ -1,3 +1,4 @@
 #PhyFoo
 
-PhyFoo is a software package for investigating several aspects of phylogenetic footprinting.
+*PhyFoo* is a software package for investigating several aspects of phylogenetic footprinting. PhyFoo is used to produce the results of the articles "Detecting and correcting the binding-affinity bias in ChIP-seq data using inter-species information", "Unrealistic phylogenetic trees may improve phylogenetic footprinting", and"Combining phylogenetic footprinting with motif models incorporating intra-motif dependencies".
+Advanced users should be able to use *PhyFoo* for de-novo motif prediction. Unfortunately, it is not very user friendly yet.
