@@ -7,7 +7,7 @@
 
 `algorithm.pretrainonknownpositions`: This is an expert parameter. Set this parameter to true if you know the positions of the binding sites in the alignments. Each sequence must have an annotation of the form `MOTIF_POS=X`, where X is greater or equal than 0 and smaller than the length of the alignment.
 
-`algorithm.enableshiftcorrection`: This is an expert parameter. Set this parameter to true if at the end of an EM run JStacs should try to find the optimal shift of the inferred motif.
+`algorithm.enableshiftcorrection`: This is an expert parameter. Set this parameter to true if at the end of an EM run JStacs should try to find a shift of the inferred motif that fits the data better.
 
 ## model.*
 `model.fg.length`: The length of the expected binding sites to search for, e.g., 20. 
@@ -30,5 +30,17 @@
 
 
 ## input.*
+
+`input.dataset.bg`: The location of a text file in FASTA format containing the positive set of alignments. See [[[Data Perparation]]]
+
+`input.dataset.bg.train`: If applicable then this parameter denotes the number of positive alignments to select randomly for training. 
+
+`input.dataset.bg.test`: If applicable then this parameter denotes the number of positive alignments to select randomly for testing. If this parameter is not defined all positive alignments that are not used for training are used for testing. 
+
+`input.dataset.fg`: The location of a text file in FASTA format containing the negative set of alignments. See [[[Data Perparation]]].
+
+`input.dataset.fg.test`: If applicable then this parameter denotes the number of negative alignments to select randomly for testing. If this parameter is not defined all negative alignments that are not used for training are used for testing.
+
+`input.dataset.fg.train`: If applicable then this parameter denotes the number of negative alignments to select randomly for testing. If this parameter is not defined all alignments that are not used for training are used for testing. 
 
 ## output.*
