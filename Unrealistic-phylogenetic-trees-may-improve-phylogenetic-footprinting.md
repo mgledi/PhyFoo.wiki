@@ -36,30 +36,14 @@ Please see the TrainModel page for a more comprehensive overview of the availabl
 
 <a name="section2"></a>
 ## Train a phylogenetic footprinting model using a star topology with unified branch lengths
+Adapt the example above:
     
     # the phylogenetic tree to use in newick format. In this configuration branch lengths will be ignored
     GAMMA=0.3 # set to your prefered value
     TREE="(SPECIES_0:${GAMMA},SPECIES_1:${GAMMA},SPECIES_2:${GAMMA},SPECIES_3:${GAMMA},SPECIES_4:${GAMMA})";
-    # define the classpath with PhyFoo.jar and dependencies
-    CLASSPATH="PATH_TO_PhyFoo.jar;PATH_TO_LIBS"
-    java -cp $CLASSPATH training.Train
-    # define parameters for the algorithm
-    --algorithm.emrestarts=20
-    --algorithm.emsteps=100
-    --input.dataset.fg=YOUR_POSITIVE_DATA_SET
-    --input.dataset.bg=YOUR_NEGATIVE_DATA_SET
-    --input.splitseed=$SEED
-    --input.dataset.fg.train=SIZE_OF_THE_POSITIVE_TRAINING_DATASET
-    --input.dataset.bg.train=SIZE_OF_THE_NEGATIVE_TRAINING_DATASET
-    --input.dataset.fg.test=SIZE_OF_THE_POSITIVE_TEST_DATASET
-    --input.dataset.bg.test=SIZE_OF_THE_NEGATIVE_TEST_DATASET
-    --model.newick=$TREE
-    --model.fg.length=THE_LENGTH_OF_THE_EXEPECTED_MOTIF
-    --model.strandmodel=true
+    ...
     --model.evolution=true
-    --output.results=YOUR_OUTPUT_DIRECTORY/results.dat
-    --output.model.shm=YOUR_OUTPUT_DIRECTORY/learnedSHM.dat
-    --output.model.background=YOUR_OUTPUT_DIRECTORY/learnedBG.dat
+    ...
 
 <a name="section3"></a>
 ## Print motif
