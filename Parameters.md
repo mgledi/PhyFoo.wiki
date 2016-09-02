@@ -31,7 +31,7 @@
 
 ## input.*
 
-`input.dataset.bg`: The location of a text file in FASTA format containing the positive set of alignments. See [[Data Perparation]]
+`input.dataset.bg`: The location of a text file in FASTA format containing the positive set of alignments. See [[Dataset-preparation]]
 
 `input.dataset.bg.train`: If applicable then this parameter denotes the number of positive alignments to select randomly for training. 
 
