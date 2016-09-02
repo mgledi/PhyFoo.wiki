@@ -1,7 +1,13 @@
 This page describes the tools and their configuration used to perform de-novo motif discovery in the publication "Unrealistic phylogenetic trees may improve phylogenetic footprinting".
 
+# Table of Contents
+1. [Train a phylogenetic footprinting model ignoring topology and branch lengthsexample](#section1)
+2. [Train a phylogenetic footprinting model using a star topology with unified branch lengths](#example2)
+3. [Print a motif](#third-example)
+
 
 ## Train a phylogenetic footprinting model ignoring topology and branch lengths
+<a name="section1"></a>
 Please see the TrainModel page for a more comprehensive overview of the available parameters for model training. The following configuration can be used to train a model without evolution. 
     
     # the phylogenetic tree to use in newick format. In this configuration branch lengths will be ignored
