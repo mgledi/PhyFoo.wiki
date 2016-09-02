@@ -1,4 +1,4 @@
-## PhyFoo: A software library based on [JStacs](http://www.jstacs.de/)to investigate phylogenetic footprinting
+## PhyFoo: A software library based on [JStacs](http://www.jstacs.de/) to investigate phylogenetic footprinting
 
 **PhyFoo** is a open source software library based on JStacs developed for investigating several aspects of phylogenetic footprinting. **PhyFoo** is extensively used during my PhD "Contributions to the understanding of gene regulation." Especially, **PhyFoo** was used to produce the results presented in the articles 
 * "Detecting and correcting the binding-affinity bias in ChIP-seq data using inter-species information", 
