@@ -2,12 +2,11 @@ This page describes the tools and their configuration used to perform de-novo mo
 
 # Table of Contents
 1. [Train a phylogenetic footprinting model ignoring topology and branch lengthsexample](#section1)
-2. [Train a phylogenetic footprinting model using a star topology with unified branch lengths](#example2)
-3. [Print a motif](#third-example)
+2. [Train a phylogenetic footprinting model using a star topology with unified branch lengths](#section2)
+3. [Print a motif](#section3)
 
-
-## Train a phylogenetic footprinting model ignoring topology and branch lengths
 <a name="section1"></a>
+## Train a phylogenetic footprinting model ignoring topology and branch lengths
 Please see the TrainModel page for a more comprehensive overview of the available parameters for model training. The following configuration can be used to train a model without evolution. 
     
     # the phylogenetic tree to use in newick format. In this configuration branch lengths will be ignored
@@ -35,6 +34,7 @@ Please see the TrainModel page for a more comprehensive overview of the availabl
     --output.model.shm=YOUR_OUTPUT_DIRECTORY/learnedSHM.dat
     --output.model.background=YOUR_OUTPUT_DIRECTORY/learnedBG.dat
 
+<a name="section2"></a>
 ## Train a phylogenetic footprinting model using a star topology with unified branch lengths
     
     # the phylogenetic tree to use in newick format. In this configuration branch lengths will be ignored
@@ -61,4 +61,5 @@ Please see the TrainModel page for a more comprehensive overview of the availabl
     --output.model.shm=YOUR_OUTPUT_DIRECTORY/learnedSHM.dat
     --output.model.background=YOUR_OUTPUT_DIRECTORY/learnedBG.dat
 
+<a name="section3"></a>
 ## Print motif
