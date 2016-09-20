@@ -44,3 +44,8 @@
 `input.dataset.fg.train`: If applicable then this parameter denotes the number of negative alignments to select randomly for testing. If this parameter is not defined all alignments that are not used for training are used for testing. 
 
 ## output.*
+`output.model.shm`: The path to the file where to write the inferred SingleMotifHiddenMixtureModel to. This Model consists of a MotifModel optionally wrapped by a StrandModel and a flanking BackgroundModel.
+
+`output.model.background`: The path to the file where to write the inferred BackgroundModel to.
+
+`output.results`: The path to the file where to write the results of the classification test to. Line 3 contains the area under the ROC curve. Line 4 contains the area under the PR curve. 
