@@ -36,7 +36,7 @@ Add the following parameters to the previous example:
     
     
     --output.result=true
-    --output.bg=YOUR_OUTPUT_DIRECTORY/learnedBG.dat
+    --output.model.background=YOUR_OUTPUT_DIRECTORY/learnedBG.dat
     
 
 <a name="section3"></a>
